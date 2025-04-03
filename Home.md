@@ -1,0 +1,6 @@
+
+HuskyConnect is a dynamic and scalable social platform built with modern web technologies, including a microservices-based backend using Node.js and Express.js, and a responsive frontend styled with Tailwind CSS. Designed specifically for Northeastern University students, HuskyConnect fosters meaningful campus engagement by enabling students to join committees, share posts, and connect with peers in a secure, easy-to-navigate environment.
+
+What makes HuskyConnect truly powerful is its modular architecture and real-time features, such as group chats and personalized profile feeds. The platform leverages JWT-based authentication for security and integrates with cloud-native services to ensure performance and scalability. Whether you’re a new student looking to join communities or a leader managing a committee, HuskyConnect simplifies digital campus life through intuitive design and robust backend services.
+
+From streamlined communication to seamless content sharing, HuskyConnect empowers NEU students to stay connected, stay informed, and build their campus identity online. Welcome to a smarter, community-first experience—built by students, for students.
