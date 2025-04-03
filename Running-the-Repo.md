@@ -1,7 +1,7 @@
 ### #  Running the REPO
 
-git clone https://github.com/ChaityaVohera/CSYE-7230.git
-cd CSYE-7230
+* git clone https://github.com/ChaityaVohera/CSYE-7230.git
+* cd CSYE-7230
 
 
 ### #  Copy the environment variables below and create a .env file in the backend/ directory:
@@ -18,6 +18,6 @@ EMAIL_FROM=noreply@huskyconnect.app
 ### # Start the App Locally
 
 In one terminal:
-cd backend
-npm install
-npm run dev
+* cd backend
+* npm install
+* npm run dev
