@@ -1,19 +1,19 @@
-# 📝 Committee-Based Social Interaction
+# Committee-Based Social Interaction
 
 Connect and collaborate with peers through HuskyConnect’s committee-driven social structure. Students can join campus committees, view posts relevant to their interests, and engage with fellow members through likes, comments, and discussions. The intuitive interface ensures that participation feels natural, encouraging community growth and shared engagement.
 
-# 💬 Real-Time Group Chat & Messaging
+# Real-Time Group Chat & Messaging
 
 Communicate seamlessly with other users using the real-time group chat feature. Whether it’s coordinating events, sharing updates, or having casual conversations, the platform’s chat system allows one-on-one and group messaging. Integrated with secure authentication and scalable socket-based communication, it keeps conversations fast, reliable, and user-friendly.
 
-# # Secure User Authentication
+#  Secure User Authentication
 
 Powered by robust JWT-based authentication, HuskyConnect ensures a secure and trusted user environment. Student verification is integrated via NEU’s authentication system, allowing only verified users to register, join committees, and access personalized content. Admin accounts offer moderation and user management functionalities for platform governance.
 
-# 🧠 Personalized Feed & Recommendations
+# Personalized Feed & Recommendations
 
 Stay updated with a curated feed showcasing the latest posts from committees you’ve joined. HuskyConnect learns from your interactions to highlight content that matters most to you. Whether it’s event announcements, community discussions, or trending posts, your dashboard keeps you informed and connected.
 
-# 📱 Responsive and Accessible UI
+#  Responsive and Accessible UI
 
 Built using modern UI libraries and styled with Tailwind CSS, HuskyConnect offers a consistent, responsive experience across all devices. Whether you’re browsing on a laptop, tablet, or mobile phone, the platform adapts to your screen size, ensuring accessibility and usability wherever you go.
