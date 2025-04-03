@@ -1,10 +1,10 @@
-#  Running the REPO
+### #  Running the REPO
 
 git clone https://github.com/ChaityaVohera/CSYE-7230.git
 cd CSYE-7230
 
 
-#  Copy the environment variables below and create a .env file in the backend/ directory:
+### #  Copy the environment variables below and create a .env file in the backend/ directory:
 
 PORT=5000
 JWT_SECRET=your_jwt_secret
@@ -15,7 +15,7 @@ SENDGRID_API_KEY=your_sendgrid_key
 EMAIL_FROM=noreply@huskyconnect.app
 
 
-# Start the App Locally
+### # Start the App Locally
 
 In one terminal:
 cd backend
