@@ -11,32 +11,32 @@ Before you begin, ensure you have the following installed:
 ## Backend Setup
 
 	1.	Clone the Repository
-                git clone https://github.com/ChaityaVohera/CSYE-7230.git
-                cd CSYE-7230/backend
+               *  git clone https://github.com/ChaityaVohera/CSYE-7230.git
+               *  cd CSYE-7230/backend
 
     	2.	Install Dependencies
-                npm install
+                * npm install
 
 	3.	Configure Environment Variables
-                Create a .env file in the backend/ directory:
+                * Create a .env file in the backend/ directory:
                 PORT=5000
                 JWT_SECRET=your_secret_key
                 DATABASE_URL=postgresql://<user>:<password>@<host>:<port>/<db_name>
 
 	4.	Run the Server 
-                npm run dev
+             *    npm run dev
 
 
 ## Frontend Setup
 
 	1.	Navigate to the frontend directory:
-                cd ../frontend
+             *    cd ../frontend
 
 	2.	Install Dependencies
-                npm install
+              *   npm install
 
 	3.	Start the App
-                npm run dev
+               *  npm run dev
 
 	4.	Access the app at http://localhost:3000
 
@@ -45,7 +45,7 @@ Before you begin, ensure you have the following installed:
 
 	1.	Backend Testing (Jest + Supertest)
                 Run:
-                npm run test
+               *  npm run test
 
 
 	2.	Frontend Testing (optional setup)
