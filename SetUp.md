@@ -73,6 +73,6 @@ Before you begin, ensure you have the following installed:
 To run the full stack using Docker:
 docker-compose up --build
 Ensure your docker-compose.yml defines services for:
-	•	frontend
-	•	backend
-	•	postgres
+* frontend
+* backend
+* postgres
