@@ -3,6 +3,7 @@
 Connect and collaborate with peers through HuskyConnect’s committee-driven social structure. Students can join campus committees, view posts relevant to their interests, and engage with fellow members through likes, comments, and discussions. The intuitive interface ensures that participation feels natural, encouraging community growth and shared engagement.
 
 # Real-Time Group Chat & Messaging
+![groupChat](https://github.com/user-attachments/assets/553b4ecb-11cc-4c57-b968-9a38d9565e32)
 
 Communicate seamlessly with other users using the real-time group chat feature. Whether it’s coordinating events, sharing updates, or having casual conversations, the platform’s chat system allows one-on-one and group messaging. Integrated with secure authentication and scalable socket-based communication, it keeps conversations fast, reliable, and user-friendly.
 
