@@ -1,4 +1,9 @@
+
+![TechStack](https://github.com/user-attachments/assets/a53e8eda-b352-46e1-b220-133c3c4d87cc)
+
+
 ## Frontend
+
 	•	React.js & TypeScript – Modern component-based UI for building interactive interfaces.
 	•	Tailwind CSS – Utility-first framework for responsive and mobile-friendly styling.
 	•	Figma Moqups – Used for designing and prototyping user interfaces across web and mobile platforms.
