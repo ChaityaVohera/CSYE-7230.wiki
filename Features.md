@@ -1,4 +1,5 @@
 # Committee-Based Social Interaction
+![createPost](https://github.com/user-attachments/assets/6ea52378-4dd9-448a-b177-c543c3804e8e)
 
 Connect and collaborate with peers through HuskyConnect’s committee-driven social structure. Students can join campus committees, view posts relevant to their interests, and engage with fellow members through likes, comments, and discussions. The intuitive interface ensures that participation feels natural, encouraging community growth and shared engagement.
 
